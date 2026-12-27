@@ -2,7 +2,7 @@
 
 An unofficial [Archipelago](https://archipelago.gg) multiworld randomizer for **VHOLUME**, the first-person parkour game. It includes the apworld (with Options Creator support), a VHOLUME Client and an in-game mod.
 
-**[Download VHOLUME.apworld](../../releases/latest)**
+**[Download VHOLUME.apworld](https://github.com/realwaseyr/VHOLUME-Archipelago/raw/main/VHOLUME.apworld)** (version 0.17.8)
 
 ## What it does
 
